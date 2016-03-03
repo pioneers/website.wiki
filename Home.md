@@ -1,1 +1,2 @@
-Welcome to the website wiki!
+### For Developers:
+[Getting Started](Getting-started-(the-gritty-details))
