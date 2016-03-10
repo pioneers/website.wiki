@@ -1,2 +1,3 @@
 ### For Developers:
-[Getting Started](Getting-started-(the-gritty-details))
+[Getting started](Getting-started-(the-gritty-details))
+[The development workflow](The-development-workflow)
