@@ -3,7 +3,7 @@ Jekyll is written in Ruby and requires it to run in your dev environment. We *st
 
 1. Install [Vagrant](http://www.vagrantup.com/downloads) and [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
 2. Set up Axiom VM on your own computer:
-    3. Run `git pull https://github.com/pioneers/axiom.git` from the command line.
+    3. Run `git clone https://github.com/pioneers/axiom.git` from the command line.
     4. Follow the instructions in Axiom's README to set up the VM.
 3. Make files editable on your own computer by following instructions in “Other Stuff” in the Axiom README.
 
