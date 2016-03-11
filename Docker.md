@@ -40,7 +40,7 @@ Once the server is running, run the following command to navigate to the site in
 
 Copy and paste the result which should look like an ip into your browser and add ":4000". It may look like <http://192.168.99.100:4000/>
 
-To look inside the container while it has an **ENTRYPOINT set. This is useful for debugging.
+To look inside the container while it has an **ENTRYPOINT** set. This is useful for debugging.
 
     docker run -ti --rm --entrypoint sh <DOCKER_IMAGE>
 
