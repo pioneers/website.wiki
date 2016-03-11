@@ -18,11 +18,11 @@ PiE runs the website through a docker container on the web server.
 
 To try running a website identical to the site run on server:
 
-1. Open Docker either using the Docker Quick Start Terminal or opening Kitematic and selecting Docker CLI
+1. Open Docker either using the **Docker Quick Start Terminal** or opening **Kitematic** and selecting **Docker CLI**
 2. Navigate to the website folder containing website info, but specifically **docker-build.sh** and **dockerfile**
 3. Run the following command
 
-    bash docker-build.sh
+        bash docker-build.sh
 
 This will execute the following command
 
@@ -40,11 +40,11 @@ Once the server is running, run the following command to navigate to the site in
 
 Copy and paste the result which should look like an ip into your browser and add ":4000". It may look like <http://192.168.99.100:4000/>
 
-To look inside the container while it has an ENTRYPOINT set. This is useful for debugging.
+To look inside the container while it has an **ENTRYPOINT set. This is useful for debugging.
 
     docker run -ti --rm --entrypoint sh <DOCKER_IMAGE>
 
 ## Useful Resources
 
-[Building your own Docker image](https://docs.docker.com/engine/reference/builder/)
-[Keywords for writing a Dockerfile](https://docs.docker.com/engine/reference/builder/)
+- [Building your own Docker image](https://docs.docker.com/engine/reference/builder/)
+- [Keywords for writing a Dockerfile](https://docs.docker.com/engine/reference/builder/)
