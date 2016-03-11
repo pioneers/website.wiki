@@ -8,9 +8,9 @@ Docker is a platform used to run and develop software. Docker is advantageous be
 
 ### Important Vocabulary
 
-Dockerfile: a list of commands to build a Docker image
-Container: an isolated work environment on a Linux system
-Image: Software that is loaded into a container that creates a specific state
+- Dockerfile: a list of commands to build a Docker image
+- Container: an isolated work environment on a Linux system
+- Image: Software that is loaded into a container that creates a specific state
 
 ## Docker and Web Development
 
