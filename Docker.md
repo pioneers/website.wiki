@@ -17,6 +17,7 @@ Docker is a platform used to run and develop software. Docker is advantageous be
 PiE runs the website through a docker container on the web server.
 
 To try running a website identical to the site run on server:
+
 1. Open Docker either using the Docker Quick Start Terminal or opening Kitematic and selecting Docker CLI
 2. Navigate to the website folder containing website info, but specifically **docker-build.sh** and **dockerfile**
 3. Run the following command
