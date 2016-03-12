@@ -6,10 +6,13 @@
 2. Edit the file for your post (see post for details on using markdown)
 3. Preview what your post would look like when rendered [here](http://tmpvar.com/markdown.html)
 4. Rename your file with the correct date and title
-5. Upload your .markdown file to [here](https://github.com/pioneers/website/upload/_posts) and select "Commit Changes" 
+5. Upload your .markdown file to [here](https://github.com/pioneers/website/upload/_posts) and select "Create a new branch for this commit and start a pull request" 
 
 ## Writing Blog Posts with Git
 
 1. Copy example post in _drafts/folder to _posts
 2. Edit and rename your file as appropriate
 3. Submit a pull request
+
+## Resources
+* [Kramdown Syntax](http://kramdown.gettalong.org/syntax.html)
