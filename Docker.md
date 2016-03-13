@@ -24,7 +24,7 @@ To try running a website as it would be run on the server:
 
         bash docker-build.sh
 
-Thus docker will build an **image** with the **tag** pie-website using the files at **.**, the current folder. Specifically, Docker looks at the Dockerfile to build.
+Thus docker will build an **image** with the **tag** pie-website using the files at **.**, the current folder. Specifically, Docker looks at the Dockerfile to build. The second command will then launch the server.
 
 ### OSX
 
