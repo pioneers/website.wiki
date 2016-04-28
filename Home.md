@@ -6,6 +6,6 @@
 [Docker](Docker)
 
 ### For Bloggers:
-[Writing Blog Posts](Writing-Blog-Posts)
+[Creating Blog Posts](https://github.com/pioneers/website/wiki/Creating-Blog-Posts)
 
 [Using Markdown to Write Blog Posts](https://github.com/pioneers/website/wiki/Using-Markdown-To-Write-Blog-Posts)
