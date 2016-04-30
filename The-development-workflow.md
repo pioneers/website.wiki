@@ -13,11 +13,14 @@ The general flow of code looks like:
 
 pioneers/website → Bob's computer → bob/website → pioneers/website
 
-Notably, Bob **never pushes directly to pioneers/website**. He only pushes to his own repository, bob/website, and from there creates a pull request to get those changes into pioneers/website.
+Bob **never pushes directly to pioneers/website**. He only pushes to his own repository, bob/website, and from there creates a pull request to get those changes into pioneers/website.
 
 ### Testing/demonstrating changes
 [GitHub project pages](https://help.github.com/articles/creating-project-pages-manually/) are optional, but very useful for testing and showing your changes to people before actually making a pull request.
 
+Before we added Jekyll plugins, creating demos of changes was easy. Now the process is a bit more involved: [Creating a GitHub Pages demo](Creating-a-GitHub-Pages-demo-(the-gritty-details))
+
+<!--
 Setting up your project page:
 
 1. `cd` into the `website/` directory on your VM. If you followed the Getting Started guide, this should be in the `shared/` directory on your VM.
@@ -43,6 +46,7 @@ Updating your project page:
 1. Switch to your `gh-pages` branch with `git checkout gh-pages`.
 2. Run `git merge master` to merge the changes from your `master` branch into your `gh-pages` branch.
 3. This should bring up a window with some default commit message like "Merge branch 'gh-pages' into 'master'". This is normal, just save and exit.
-    4. If the message shows up in Vim: type `:wq`
-    5. If the message shows up in Emacs: type `ctrl-x ctrl-c`
+    4. If the message shows up in Vim: save and exit by typing `:wq`
+    5. If the message shows up in Emacs: save and exit by typing `ctrl-x ctrl-c`
 4. `git push origin gh-pages` to push the changes to your GitHub repo.
+-->

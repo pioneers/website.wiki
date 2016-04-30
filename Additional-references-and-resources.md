@@ -1,4 +1,4 @@
-*Note that most of these will require a pioneers.berkeley.edu email account to access.*
+*Most of these will require a pioneers.berkeley.edu email account to access.*
 - [Website meeting agendas](https://docs.google.com/a/pioneers.berkeley.edu/document/d/1BcxISRnSqxC7Ap3tii-4333hz3WSIzTnls9kDUS_4pg/edit?usp=sharing) - for a history of our trials, tribulations, and successes throughout the building of the website.
 - [Original project plan for the website](https://docs.google.com/a/pioneers.berkeley.edu/document/d/1Iyw34jci8MTzhxAKk0aCeiJ41gld9m8MOZAHh9PbKZ4/edit?usp=sharing)
 - [Leadership's feedback](https://docs.google.com/a/pioneers.berkeley.edu/document/d/1aKgBSjpZ5O908Fzj8lOWUeHGuOBLziNwaO3Vckaj0uM/edit?usp=sharing) which guided us when building the website
