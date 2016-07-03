@@ -1,0 +1,1 @@
+`git push dokku@<ip address>:website master`
