@@ -12,6 +12,8 @@ Docker is a platform used to run and develop software. Docker is advantageous be
 - Container: an isolated work environment on a Linux system
 - Image: Software that is loaded into a container that creates a specific state
 
+If making an analogy to programming, an image could be thought of as a class, while a container could be thought of as an image.
+
 ## Docker and Web Development
 
 PiE runs the website through a Docker container on the web server.
@@ -51,3 +53,4 @@ or
 
 - [Building your own Docker image](https://docs.docker.com/engine/reference/builder/)
 - [Keywords for writing a Dockerfile](https://docs.docker.com/engine/reference/builder/)
+- [Newbie's Overview of Docker](http://www.troubleshooters.com/linux/docker/docker_newbie.htm)
