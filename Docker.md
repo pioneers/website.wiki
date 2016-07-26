@@ -21,25 +21,12 @@ PiE runs the website through a Docker container on the web server.
 To try running a website as it would be run on the server:
 
 1. Open Docker either using the **Docker Quick Start Terminal** or opening **Kitematic** and selecting **Docker CLI**
-2. Navigate to the website folder containing website info, but specifically **docker-build.sh** and **dockerfile**
+2. Navigate to the website folder containing website info, but specifically **docker-dev.sh**
 3. Run the following command to rebuild and run the website
 
-        bash docker-build.sh
+        bash docker-dev.sh
 
-Thus docker will build an **image** with the **tag** pie-website using the files at **.**, the current folder. Specifically, Docker looks at the Dockerfile to build. The second command will then launch the server.
-
-### OSX
-
-Once the server is running, run the following command to get an IP address that you would navigate to access the site
-
-    docker-machine ip default
-
-Copy and paste the result which should look like an ip into your browser and add ":4000". It may look like <http://192.168.99.100:4000/>
-
-### Ubuntu 
-
-Once the server is running, then the site should be accessible at either
-`0.0.0.0:4000` or `127.0.0.0:4000` via your browser
+Docker will then create a container off of (nearly) the same image that the server uses. Users should see the Jekyll build script come up. The resulting website will be available at <http://localhost:4000>.
 
 ### Debugging
 To look inside the container while it has an **ENTRYPOINT** set. This is useful for debugging.
