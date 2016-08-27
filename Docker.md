@@ -12,7 +12,7 @@ Docker is a platform used to run and develop software. Docker is advantageous be
 - Container: an isolated work environment on a Linux system
 - Image: Software that is loaded into a container that creates a specific state
 
-If making an analogy to programming, an image could be thought of as a class, while a container could be thought of as an image.
+If making an analogy to programming, an image could be thought of as a class, while a container could be thought of as an instance.
 
 ## Docker and Web Development
 
