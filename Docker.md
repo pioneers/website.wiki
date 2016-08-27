@@ -4,7 +4,9 @@
 
 Docker is a platform used to run and develop software. Docker is advantageous because it allows developers to run their software in the same environment would be run on a server or elsewhere.
 
-[Get Started with Docker] (http://docs.docker.com/) will walk you through installation as well as your first image and container.
+## Installation
+
+[Get Started with Docker] (https://docs.docker.com/) will walk you through installation.
 
 ### Important Vocabulary
 
@@ -20,21 +22,13 @@ PiE runs the website through a Docker container on the web server.
 
 To try running a website as it would be run on the server:
 
-1. Open Docker either using the **Docker Quick Start Terminal** or opening **Kitematic** and selecting **Docker CLI**
+1. Start Docker through the **Docker app** or **Docker Quick Start Terminal**
 2. Navigate to the website folder containing website info, but specifically **docker-dev.sh**
-3. Run the following command to rebuild and run the website
+3. Make sure that you started Docker and then run the following command to rebuild and run the website
 
         bash docker-dev.sh
 
 Docker will then create a container off of (nearly) the same image that the server uses. Users should see the Jekyll build script come up. The resulting website will be available at <http://localhost:4000>.
-
-### Debugging
-To look inside the container while it has an **ENTRYPOINT** set. This is useful for debugging.
-
-    docker run -ti --rm --entrypoint sh <DOCKER_IMAGE>
-or
-
-    docker exec -it <CONTAINER_NAME> sh
 
 ## Useful Resources
 
