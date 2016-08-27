@@ -4,7 +4,7 @@
 
 Docker is a platform used to run and develop software. Docker is advantageous because it allows developers to run their software in the same environment would be run on a server or elsewhere.
 
-## Installation
+### Installation
 
 [Get Started with Docker] (https://docs.docker.com/) will walk you through installation.
 
