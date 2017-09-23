@@ -15,6 +15,8 @@ pioneers/website → Bob's computer → bob/website → pioneers/website
 
 Bob **never pushes directly to pioneers/website**. He only pushes to his own repository, bob/website, and from there creates a pull request to get those changes into pioneers/website.
 
+Basically, for **pulling changes from the pioneers repo**, run `git pull pioneers master`. For pushing changes, do `git push origin master` (or whatever branch you're working on).
+
 ### Testing/demonstrating changes
 [GitHub project pages](https://help.github.com/articles/creating-project-pages-manually/) are optional, but very useful for testing and showing your changes to people before actually making a pull request.
 
