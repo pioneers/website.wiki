@@ -11,7 +11,7 @@ Bootstrap is basically a bunch of CSS classes and styling that you can quickly u
 Here are some things that are the primary features of Bootstrap, and things I consider essentials that you should learn, or at least know of.
 * [Grid system](https://bootstrapdocs.com/v3.3.5/docs/css/#grid): Allows you tile multiple items in rows, and have them responsively stack or change order when the screen size changes.
 * [Responsive components](https://bootstrapdocs.com/v3.3.5/docs/css/#responsive-utilities): These components allow you to resize something based on screen size. Vital for making something mobile friendly.
-* [Components](https://bootstrapdocs.com/v3.3.5/docs/components/): All the Bootstrap components. Read over them to get a general view of what components there are in Web Development.
+* [Components](https://bootstrapdocs.com/v3.3.5/docs/components/): All the Bootstrap components. Read over them to get a general view of what components people use for modern web development.
 
 # Styling + SASS
 [Sass](http://sass-lang.com/guide) is basically a superset of CSS. It adds the power of variables and functions to CSS.
