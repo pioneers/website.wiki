@@ -7,6 +7,7 @@ Note: Some of these links will require your Pioneers email to view.
 
 [Jekyll Usage](https://github.com/pioneers/website/wiki/Jekyll-Usage)
 
+[Styles and Bootstrap](https://github.com/pioneers/website/wiki/Styles-and-Bootstrap)
 
 [Docker](Docker)
 
