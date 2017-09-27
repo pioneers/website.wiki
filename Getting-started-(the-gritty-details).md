@@ -1,5 +1,5 @@
 ## 2017-2018 Procedures:
-* Please follow the new procedures described in [Website Setup Doc].(https://docs.google.com/document/d/14hePb_iyx7f3JbPkDooNjDOiIoC6gGtd7n-FRceF1GE/edit#)
+* Please follow the new procedures described in [Website Setup Doc](https://docs.google.com/document/d/14hePb_iyx7f3JbPkDooNjDOiIoC6gGtd7n-FRceF1GE/edit#). Updated as of September 26, 2017.
 
 * Reasoning: in the past, Axiom VM was recommended so to standardize the development environment. However, due to the development slowdown and relative simplicity of packages needed, in addition to package managers like Yarn that make dev environment maintenance easier, the project manager this year deems that we can move back to just installing directly on our machines. Yay for a faster development setup and not needing to boot up a virtual machine each time. That being said, the VM is actually what we have on the actual server, so it'd be interesting to look into how it is automated.
 
