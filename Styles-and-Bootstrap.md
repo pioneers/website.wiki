@@ -13,7 +13,7 @@ Here are some things that are the primary features of Bootstrap, and things I co
 * [Responsive components](https://bootstrapdocs.com/v3.3.5/docs/css/#responsive-utilities): These components allow you to resize something based on screen size. Vital for making something mobile friendly.
 * [Components](https://bootstrapdocs.com/v3.3.5/docs/components/): All the Bootstrap components. Read over them to get a general view of what components there are in Web Development.
 
-### Styling + SASS
+# Styling + SASS
 [Sass](http://sass-lang.com/guide) is basically a superset of CSS. It adds the power of variables and functions to CSS.
 * `_sass/bootstrap/_variables.scss`: contains all the global variables that are populated throughout Bootstrap, such as `$pie-blue`. It determines button colors, etc.
 * `_sass/styles.scss`: All our custom made component styles are here. For example, the styling for the timeline in `compete/rc-spring.html` is here.
