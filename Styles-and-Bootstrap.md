@@ -2,7 +2,7 @@ Every (well-designed and written) website uses some sort of CSS to give it consi
 
 # Bootstrap
 ## What is Bootstrap?
-Bootstrap is basically a bunch of CSS classes and styling that you can quickly use to build a modern, responsive, good-looking web page/app relatively quickly. We use Bootstrap v3.5.5, with the [css docs here](https://bootstrapdocs.com/v3.3.5/docs/css/) and [components here](https://bootstrapdocs.com/v3.3.5/docs/components/). Whenever you are interested in some sort of component, such as a pop-up modal or an accordian, just look at the doc Google "bootstrap modal" and you should find how to use it. It's also worth reading through to get a general idea of what kind of components there generally are.
+Bootstrap is basically a bunch of CSS classes and styling that you can quickly use to build a modern, responsive, good-looking web page/app relatively quickly. We use Bootstrap v3.5.5, with the [css docs here](https://bootstrapdocs.com/v3.3.5/docs/css/) and [components here](https://bootstrapdocs.com/v3.3.5/docs/components/). Whenever you are interested in some sort of component, such as a pop-up modal or an accordian, just look at the docs, or Google "bootstrap modal" and you should find how to use it. It's also worth reading through the components page to get a general idea of what kind of components there generally are.
 
 ![Bootstrap](https://getbootstrap.com/docs/3.3/examples/screenshots/theme.jpg)
 
