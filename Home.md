@@ -9,6 +9,8 @@ Note: Some of these links will require your Pioneers email to view.
 
 [Styles and Bootstrap](https://github.com/pioneers/website/wiki/Styles-and-Bootstrap)
 
+[Helpful Development Tools](https://github.com/pioneers/website/wiki/Helpful-Development-Tools)
+
 [Docker](Docker)
 
 ### For Bloggers:
