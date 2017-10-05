@@ -7,6 +7,7 @@ A collection of principles we should probably have.
   * Discoverability
   * Feedback
   * Obvious and expected design
+  * Concise and clear
   * Making web content accessible
     * Easy to find or immediately available
 * Website loads quickly (image compression)
