@@ -6,7 +6,9 @@ Some tools that might be useful for development (mainly for OSX).
 * [Sublime text command line](https://www.sublimetext.com/docs/2/osx_command_line.html) (same as atom command line, but `subl file.js` or `subl folder_name`)
 
 ### Customize Terminal Look (Macs)
-My terminal: it shows current git branch and has nice colors (which I themed using Preferences) 
+It might be helpful if you customize your terminal to show the current git branch and have colors (which can be themed using Preferences)
+
+![](https://martinfitzpatrick.name/images/method/1472/GitBranchName_1.png)
 
 Alternative which I have not personally tried: [oh my zsh](http://ohmyz.sh/), pre-installs everything for you, just need to run one command to install and don’t need to do the following steps
 
