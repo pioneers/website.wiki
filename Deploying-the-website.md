@@ -4,7 +4,11 @@ In order to be able to push to the server, contact one of the server administrat
 
 After having your public SSH key added, try:
 
-`ssh dokku@<ip address>`
+```
+ssh dokku@<ip address>
+```
+
+Check the wiki for IP address.
 
 If it worked, congrats! You can now push changes to the website by running this command from within your local copy of the website repo:
 
