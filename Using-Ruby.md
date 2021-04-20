@@ -1,5 +1,3 @@
-# Ruby
-
 ## Ruby Versions
 
 There are multiple versions of Ruby. Macs come preintalled with Ruby.
