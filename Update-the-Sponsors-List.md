@@ -32,7 +32,7 @@ The file to edit is website/support-pie/index.html. This can be done in two ways
 &lt;/div&gt;
 </pre>
 4. It's easiest to paste beneath the closing &lt;/div&gt; from the previous company entry. Note that order matters. The order the companies show up in the HTML file is the order the images will show in the website.
-5. Save your changes and commmit.
+5. Save your changes and commit.
 
 # Viewing the Results
 1. Navigate to [https://github.com/pioneers/website/pulls](https://github.com/pioneers/website/pulls)
