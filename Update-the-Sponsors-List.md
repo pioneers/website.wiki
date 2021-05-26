@@ -16,7 +16,7 @@ Upload the image to website/assets/images/sponsors/. This can be done in two way
 # Starting Changes to the Sponsor Page
 The file to edit is website/support-pie/index.html. This can be done in two ways:
 1. Navigate to [https://github.com/pioneers/website/blob/master/support-pie/index.html](https://github.com/pioneers/website/blob/master/support-pie/index.html). In the top left of the page, click the button labeled "Master." From the dropdown menu, select your previous branch (should be something like username-patch-#). After, select the pencil icon on the right side of the page, just above the start of the code. Move on to the next section of this wiki titled "Editing the Sponsor Page."
-2. You're going to push changes to your branch form your terminal like the absolute monster gamer you know you truly are. Be ready.
+2. You're going to push changes to your branch from your terminal like the absolute monster gamer you know you truly are. Be ready.
 
 # Editing the Sponsor Page
 1. Determine the tier of your sponsor (Platinum, Gold, Silver, Bronze).
@@ -31,16 +31,17 @@ The file to edit is website/support-pie/index.html. This can be done in two ways
 	&lt;/a&gt;
 &lt;/div&gt;
 </pre>
-4. It's easiest paste beneath the closing &lt;/div&gt; from the previous customer entry. Note that order matters. The order the companies show up in the HTML file is the order the images will show in the website.
+4. It's easiest to paste beneath the closing &lt;/div&gt; from the previous company entry. Note that order matters. The order the companies show up in the HTML file is the order the images will show in the website.
 5. Save your changes and commmit.
 
-# Viewing the Restults
+# Viewing the Results
 1. Navigate to [https://github.com/pioneers/website/pulls](https://github.com/pioneers/website/pulls)
 2. Select your recently made pull request (probably something like "Add sponsor logo")
 3. Look for the Render bot post
 4. Click the first link provided in the post. It should look something like
 <pre>Your Render PR Server URL is https://website-staging-pr-###.onrender.com.</pre>
-5. It might take a couple minutes to load, but you will see a newly made PiE website with your recently added changes! Assuming you didn't break anything :)
+5. It might take a couple of minutes to load, but you will see a newly made PiE website with your recently added changes! Assuming you didn't break anything :)
+
 Alternatively, you can use your local build like the absolute bad boi that you know you are.
 
 # Wrapping Up
