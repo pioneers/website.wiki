@@ -45,6 +45,6 @@ The file to edit is website/support-pie/index.html. This can be done in two ways
 Alternatively, you can use your local build like the absolute bad boi that you know you are.
 
 # Wrapping Up
-1. Beg someone to approve your pull request
-2. Beg someone to redeploy the website with your newly merged changed to master
+1. Beg someone to approve your pull request (probably want to message #website aka #infrastructure in Slack)
+2. Beg someone to redeploy the website with your newly merged changed to master (probably want to message #website aka #infrastructure in Slack)
 3. Profit 
