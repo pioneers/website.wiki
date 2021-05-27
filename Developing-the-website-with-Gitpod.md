@@ -11,4 +11,5 @@ Gitpod provides a pre-configured environment and text editor in the browser. Dev
  - Check "public_repo" for "Write access to code in public repositories and organizations"
  - Click "Update Permissions" and proceed to grant the permissions in GitHub
 5. [Open your Gitpod workspace with this link](https://gitpod.io/#https://github.com/pioneers/website/tree/gitpods)
+6. Wait for Gitpod to load your workspace. This may take 5 minutes.
 6. Make changes. Commit and push changes.
