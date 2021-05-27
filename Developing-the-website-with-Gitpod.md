@@ -13,4 +13,5 @@ Gitpod provides a pre-configured environment and text editor in the browser. Dev
 5. [Open your Gitpod workspace with this link](https://gitpod.io/#https://github.com/pioneers/website/tree/gitpods)
 6. Wait for Gitpod to load your workspace. This may take 5 minutes.
 7. When the jekyll serve finishes building, Gitpod will open a new tab with the preview of your website
-6. Make changes. Commit and push changes.
+8. Make changes. Commit and push changes.
+9. Create a pull request!
