@@ -1,4 +1,4 @@
-Gitpod provides a pre-configured environment and text editor in the browser. Developers can quickly jump into making changes without worrying about how to install the correct version of Ruby and Jekyll.
+Gitpod provides a pre-configured environment and text editor in the browser. Developers can quickly jump into making changes without worrying about how to install the correct version of Ruby and Jekyll. Developers can also live share the website preview while developing.
 
 # How to use Gitpod
 
