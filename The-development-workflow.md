@@ -20,7 +20,7 @@ Basically, for **pulling changes from the pioneers repo**, run `git pull pioneer
 ### Testing/demonstrating changes
 [GitHub project pages](https://help.github.com/articles/creating-project-pages-manually/) are optional, but very useful for testing and showing your changes to people before actually making a pull request.
 
-Before we added Jekyll plugins, creating demos of changes was easy. Now the process is a bit more involved: [Creating a GitHub Pages demo](Creating-a-GitHub-Pages-demo-(the-gritty-details))
+Before we added Jekyll plugins, creating demos of changes was easy. Now the process is a bit more involved: [Creating a GitHub Pages demo](Creating-a-GitHub-Pages-demo)
 
 <!--
 Setting up your project page:
