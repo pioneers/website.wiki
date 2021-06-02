@@ -1,7 +1,7 @@
 Note: Some of these links will require your Pioneers email to view.
 
 ### For Developers:
-[Getting started](Getting-started-(the-gritty-details)) (Outdated. See [Website Setup Doc](https://docs.google.com/document/d/14hePb_iyx7f3JbPkDooNjDOiIoC6gGtd7n-FRceF1GE/edit#))
+[Website Setup Doc](https://docs.google.com/document/d/14hePb_iyx7f3JbPkDooNjDOiIoC6gGtd7n-FRceF1GE/edit#)
  
 [The development workflow](The-development-workflow) 
 
