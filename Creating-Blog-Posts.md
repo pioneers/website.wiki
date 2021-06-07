@@ -1,3 +1,5 @@
+tldr; copy [an existing post](https://github.com/pioneers/website/blob/master/_posts/2019-06-17-scholarship-winners-2019.markdown), edit, and commit.
+
 ## Creating Blog Posts without Git
 
 1. Copy the text of the [example post](https://raw.githubusercontent.com/pioneers/website/master/_posts/post-template.markdown).
