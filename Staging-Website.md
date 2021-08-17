@@ -1,5 +1,5 @@
 We run a staging instance of the website.
-You can find the staging website at [staging-website.pierobotics.org](staging-website.pierobotics.org).
+You can find the staging website at [staging-website.pierobotics.org](https://staging-website.pierobotics.org/).
 The staging website corresponds to the staging-website dokku app.
 
 The staging-website has two measures to prevent people and web crawlers from finding it:
